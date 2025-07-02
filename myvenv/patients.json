@@ -1,0 +1,52 @@
+{
+  "P001": {
+    "name": "Aarav Mehta",
+    "city": "Ahmedabad",
+    "age": 29,
+    "gender": "Male",
+    "height": 175,
+    "weight": 70,
+    "bmi": 22.86,
+    "verdict": "Normal"
+  },
+  "P002": {
+    "name": "Diya Sharma",
+    "city": "Delhi",
+    "age": 34,
+    "gender": "Female",
+    "height": 160,
+    "weight": 60,
+    "bmi": 23.44,
+    "verdict": "Normal"
+  },
+  "P003": {
+    "name": "Rohan Patel",
+    "city": "Mumbai",
+    "age": 45,
+    "gender": "Male",
+    "height": 170,
+    "weight": 85,
+    "bmi": 29.41,
+    "verdict": "Overweight"
+  },
+  "P004": {
+    "name": "Sneha Iyer",
+    "city": "Chennai",
+    "age": 27,
+    "gender": "Female",
+    "height": 155,
+    "weight": 45,
+    "bmi": 18.73,
+    "verdict": "Normal"
+  },
+  "P005": {
+    "name": "Kabir Singh",
+    "city": "Hyderabad",
+    "age": 52,
+    "gender": "Male",
+    "height": 180,
+    "weight": 95,
+    "bmi": 29.32,
+    "verdict": "Overweight"
+  }
+}
